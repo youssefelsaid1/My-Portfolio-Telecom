@@ -1,0 +1,2 @@
+export const Tags=({items}:{items:string[]})=><ul className="flex flex-wrap gap-2">{items.map(t=><li key={t} className="tag">{t}</li>)}</ul>;
+export const Flow=({steps}:{steps:string[]})=><ol className="my-5 space-y-2">{steps.map((x,i)=><li key={x} className="text-center">{i>0&&<div aria-hidden className="mx-auto mb-2 h-4 w-px bg-cyan"/>}<div className="rounded border border-cyan/40 p-2 text-white">{x}</div></li>)}</ol>;

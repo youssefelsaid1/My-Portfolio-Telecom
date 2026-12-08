@@ -1,0 +1,7 @@
+node_modules/
+.next/
+out/
+.env
+.env.local
+.DS_Store
+node_modules/@next/swc-win32-x64-msvc/next-swc.win32-x64-msvc.node

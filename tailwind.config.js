@@ -1,0 +1,1 @@
+module.exports={content:["./app/**/*.tsx","./components/**/*.tsx"],theme:{extend:{colors:{navy:"rgb(var(--bg) / <alpha-value>)",cyan:"rgb(var(--hi) / <alpha-value>)",electric:"#3b82f6",white:"rgb(var(--fg) / <alpha-value>)"}}}}

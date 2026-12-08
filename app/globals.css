@@ -1,0 +1,28 @@
+@tailwind base;@tailwind components;@tailwind utilities;
+:root{--bg:7 17 31;--hi:34 211 238;--fg:230 237 243;--muted:#9da7b3;color-scheme:dark}
+:root.light{--bg:240 242 245;--hi:29 78 216;--fg:36 41 47;--muted:#4b5563;color-scheme:light}
+html{scroll-behavior:smooth}
+body{@apply bg-navy pb-20 antialiased lg:pb-0 lg:pr-16;color:var(--muted);font-family:'Exo 2',sans-serif}
+section{@apply mx-auto max-w-6xl px-5 py-20}
+h1,h2,h3{font-family:Rajdhani,sans-serif}
+h2{@apply mb-12 text-center text-3xl sm:text-5xl font-bold uppercase text-white}
+h2::after{content:"";@apply mx-auto mt-3 block h-1 w-20 bg-cyan}
+h3{@apply text-xl font-bold text-white}
+.card{@apply rounded-lg border border-white/10 bg-white/[.03] p-6 transition hover:-translate-y-1 hover:border-cyan}
+.btn{@apply rounded-full border border-cyan px-6 py-2.5 font-semibold text-white transition hover:bg-cyan/15}
+.tag{@apply rounded border border-cyan/30 px-2 py-1 text-xs;font-family:'Space Mono',monospace}
+input,textarea{@apply w-full rounded-md border border-white/15 bg-white/5 p-3 text-white}
+:focus-visible{@apply outline outline-2 outline-cyan}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+.card{@apply backdrop-blur;background-image:linear-gradient(135deg,rgb(59 130 246/.08),transparent)}
+.card:hover{box-shadow:0 0 24px rgb(var(--hi)/.2)}
+input,textarea{transition:.2s}input:focus,textarea:focus{box-shadow:0 0 16px rgb(var(--hi)/.35)}
+.progress{position:fixed;inset:0 0 auto;height:3px;z-index:40;background:rgb(var(--hi));transform-origin:left;transform:scaleX(var(--p,0))}
+.glow{display:none;position:fixed;left:-200px;top:-200px;width:400px;height:400px;pointer-events:none;translate:var(--x,-999px) var(--y,-999px);background:radial-gradient(circle,rgb(var(--hi)/.1),transparent 65%)}
+.net{position:relative;isolation:isolate}
+.net::before{content:"";position:absolute;inset:0;z-index:-1;opacity:.25;background-image:radial-gradient(rgb(var(--hi)) 1px,transparent 1.5px),radial-gradient(circle at 70% 30%,rgb(var(--hi)/.35),transparent 40%);background-size:32px 32px,100% 100%;animation:pulse 6s ease-in-out infinite}
+.enter{animation:enter .6s ease-out backwards}.reveal{animation:reveal 1s .2s ease-out backwards}
+@keyframes enter{from{opacity:0;translate:0 20px}}@keyframes reveal{from{clip-path:inset(0 100% 0 0)}}@keyframes pulse{50%{opacity:.1}}
+::-webkit-scrollbar{width:10px}::-webkit-scrollbar-thumb{background:rgb(var(--hi)/.5);border-radius:9px}
+@media (hover:hover) and (pointer:fine){.glow{display:block}}
+@media (prefers-reduced-motion:reduce){*,*::before{animation:none!important}.glow{display:none}}
